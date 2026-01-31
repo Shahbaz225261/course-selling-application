@@ -1,0 +1,1 @@
+export const JWT_SECRET = "wbek12ek1";
